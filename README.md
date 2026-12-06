@@ -1,6 +1,6 @@
 # JalRakshak (Water Guardian) 💧
 
-A comprehensive IoT-based water supply monitoring and management system for rural areas, featuring real-time sensor data collection, AI-powered anomaly detection, automated alerting, and multi-platform dashboards.
+A comprehensive IoT-based water supply monitoring and management system for rural areas, featuring real-time sensor data collection, AI-powered anomaly detection, automated alerting, and multi-platform dashboards.  
 
 ![Version](https://img.shields.io/badge/version-1.0.0-blue.svg)
 ![License](https://img.shields.io/badge/license-MIT-green.svg)
